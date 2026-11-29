@@ -2,7 +2,7 @@
   "version": 1,
   "leagues": {
     "brasileirao-serie-a": {
-      "fetchedAt": "2026-11-28T17:23:00.345Z",
+      "fetchedAt": "2026-11-29T17:26:48.017Z",
       "matches": [
         {
           "id": "401840808",
@@ -8796,9 +8796,12 @@
           "kickoff": "2026-11-28T21:00:00.000-03:00",
           "date": "2026-11-28",
           "venue": "Joao Havelange Stadium",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 1,
+            "away": 2
+          }
         },
         {
           "id": "401841333",
@@ -9139,7 +9142,7 @@
       ]
     },
     "brasileirao-serie-b": {
-      "fetchedAt": "2026-11-28T17:23:00.345Z",
+      "fetchedAt": "2026-11-29T17:26:48.017Z",
       "matches": [
         {
           "id": "401860064",
@@ -18350,9 +18353,12 @@
           "kickoff": "2026-11-28T20:00:00.000-03:00",
           "date": "2026-11-28",
           "venue": "Arena Castelão",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 2,
+            "away": 0
+          }
         }
       ]
     },
@@ -30073,7 +30079,7 @@
       ]
     },
     "libertadores": {
-      "fetchedAt": "2026-11-01T15:47:09.513Z",
+      "fetchedAt": "2026-11-29T17:26:48.017Z",
       "matches": [
         {
           "id": "401842610",
@@ -33788,9 +33794,12 @@
           "kickoff": "2026-11-28T17:00:00.000-03:00",
           "date": "2026-11-28",
           "venue": "Estadio Centenario",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 1,
+            "away": 0
+          }
         }
       ]
     },
