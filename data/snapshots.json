@@ -2,7 +2,7 @@
   "version": 1,
   "leagues": {
     "brasileirao-serie-a": {
-      "fetchedAt": "2026-11-30T21:59:12.276Z",
+      "fetchedAt": "2026-12-03T10:59:58.270Z",
       "matches": [
         {
           "id": "401840808",
@@ -8964,9 +8964,12 @@
           "kickoff": "2026-12-02T21:30:00.000-03:00",
           "date": "2026-12-02",
           "venue": "Arena da Baixada",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 1,
+            "away": 1
+          }
         },
         {
           "id": "401841339",
@@ -8985,9 +8988,12 @@
           "kickoff": "2026-12-02T21:30:00.000-03:00",
           "date": "2026-12-02",
           "venue": "Arena Fonte Nova",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 2,
+            "away": 1
+          }
         },
         {
           "id": "401841340",
@@ -9006,9 +9012,12 @@
           "kickoff": "2026-12-02T21:30:00.000-03:00",
           "date": "2026-12-02",
           "venue": "Estadio Mineirão",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 3,
+            "away": 2
+          }
         },
         {
           "id": "401841341",
@@ -9027,9 +9036,12 @@
           "kickoff": "2026-12-02T21:30:00.000-03:00",
           "date": "2026-12-02",
           "venue": "Estadio do Maracana",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 0,
+            "away": 0
+          }
         },
         {
           "id": "401841347",
@@ -9048,9 +9060,12 @@
           "kickoff": "2026-12-02T21:30:00.000-03:00",
           "date": "2026-12-02",
           "venue": "Arena do Grêmio",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 1,
+            "away": 0
+          }
         },
         {
           "id": "401841343",
@@ -9069,9 +9084,12 @@
           "kickoff": "2026-12-02T21:30:00.000-03:00",
           "date": "2026-12-02",
           "venue": "Allianz Parque",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 1,
+            "away": 1
+          }
         },
         {
           "id": "401841344",
@@ -9090,9 +9108,12 @@
           "kickoff": "2026-12-02T21:30:00.000-03:00",
           "date": "2026-12-02",
           "venue": "Estádio Municipal Cicero de Souza Marques",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 2,
+            "away": 1
+          }
         },
         {
           "id": "401841345",
@@ -9111,9 +9132,12 @@
           "kickoff": "2026-12-02T21:30:00.000-03:00",
           "date": "2026-12-02",
           "venue": "Mangueirão",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 0,
+            "away": 3
+          }
         },
         {
           "id": "401841346",
@@ -9132,9 +9156,12 @@
           "kickoff": "2026-12-02T21:30:00.000-03:00",
           "date": "2026-12-02",
           "venue": "Estádio Vila Belmiro (Urbano Caldeira)",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 4,
+            "away": 0
+          }
         },
         {
           "id": "401841342",
@@ -9153,9 +9180,12 @@
           "kickoff": "2026-12-02T21:30:00.000-03:00",
           "date": "2026-12-02",
           "venue": "Estádio São Januário",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 3,
+            "away": 0
+          }
         }
       ]
     },
