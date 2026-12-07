@@ -23419,7 +23419,7 @@
       ]
     },
     "copa-do-brasil": {
-      "fetchedAt": "2026-11-25T18:58:53.350Z",
+      "fetchedAt": "2026-12-07T22:30:40.021Z",
       "matches": [
         {
           "id": "401858546",
@@ -27134,9 +27134,12 @@
           "kickoff": "2026-12-06T16:00:00.000-03:00",
           "date": "2026-12-06",
           "venue": "Arena BRB Mané Garrincha",
-          "status": "scheduled",
+          "status": "finished",
           "broadcasters": [],
-          "score": null
+          "score": {
+            "home": 1,
+            "away": 2
+          }
         }
       ]
     },
